@@ -1,0 +1,441 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\BloodyDoc21\\source\\trpo\\1\\laba1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{55AE2E1F-0FE0-46F6-BB67-B9DB60104AF4}|laba1.csproj|c:\\users\\bloodydoc21\\source\\trpo\\1\\laba1\\repositories\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55AE2E1F-0FE0-46F6-BB67-B9DB60104AF4}|laba1.csproj|solutionrelative:repositories\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55AE2E1F-0FE0-46F6-BB67-B9DB60104AF4}|laba1.csproj|c:\\users\\bloodydoc21\\source\\trpo\\1\\laba1\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55AE2E1F-0FE0-46F6-BB67-B9DB60104AF4}|laba1.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55AE2E1F-0FE0-46F6-BB67-B9DB60104AF4}|laba1.csproj|c:\\users\\bloodydoc21\\source\\trpo\\1\\laba1\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{55AE2E1F-0FE0-46F6-BB67-B9DB60104AF4}|laba1.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55AE2E1F-0FE0-46F6-BB67-B9DB60104AF4}|laba1.csproj|c:\\users\\bloodydoc21\\source\\trpo\\1\\laba1\\views\\products\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{55AE2E1F-0FE0-46F6-BB67-B9DB60104AF4}|laba1.csproj|solutionrelative:views\\products\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55AE2E1F-0FE0-46F6-BB67-B9DB60104AF4}|laba1.csproj|c:\\users\\bloodydoc21\\source\\trpo\\1\\laba1\\views\\products\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{55AE2E1F-0FE0-46F6-BB67-B9DB60104AF4}|laba1.csproj|solutionrelative:views\\products\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55AE2E1F-0FE0-46F6-BB67-B9DB60104AF4}|laba1.csproj|c:\\users\\bloodydoc21\\source\\trpo\\1\\laba1\\views\\products\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{55AE2E1F-0FE0-46F6-BB67-B9DB60104AF4}|laba1.csproj|solutionrelative:views\\products\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55AE2E1F-0FE0-46F6-BB67-B9DB60104AF4}|laba1.csproj|c:\\users\\bloodydoc21\\source\\trpo\\1\\laba1\\views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{55AE2E1F-0FE0-46F6-BB67-B9DB60104AF4}|laba1.csproj|solutionrelative:views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55AE2E1F-0FE0-46F6-BB67-B9DB60104AF4}|laba1.csproj|c:\\users\\bloodydoc21\\source\\trpo\\1\\laba1\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{55AE2E1F-0FE0-46F6-BB67-B9DB60104AF4}|laba1.csproj|solutionrelative:views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55AE2E1F-0FE0-46F6-BB67-B9DB60104AF4}|laba1.csproj|c:\\users\\bloodydoc21\\source\\trpo\\1\\laba1\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55AE2E1F-0FE0-46F6-BB67-B9DB60104AF4}|laba1.csproj|solutionrelative:controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55AE2E1F-0FE0-46F6-BB67-B9DB60104AF4}|laba1.csproj|c:\\users\\bloodydoc21\\source\\trpo\\1\\laba1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55AE2E1F-0FE0-46F6-BB67-B9DB60104AF4}|laba1.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55AE2E1F-0FE0-46F6-BB67-B9DB60104AF4}|laba1.csproj|c:\\users\\bloodydoc21\\source\\trpo\\1\\laba1\\repositories\\inmemoryproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55AE2E1F-0FE0-46F6-BB67-B9DB60104AF4}|laba1.csproj|solutionrelative:repositories\\inmemoryproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55AE2E1F-0FE0-46F6-BB67-B9DB60104AF4}|laba1.csproj|c:\\users\\bloodydoc21\\source\\trpo\\1\\laba1\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55AE2E1F-0FE0-46F6-BB67-B9DB60104AF4}|laba1.csproj|solutionrelative:models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55AE2E1F-0FE0-46F6-BB67-B9DB60104AF4}|laba1.csproj|c:\\users\\bloodydoc21\\source\\trpo\\1\\laba1\\controllers\\healthcarecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55AE2E1F-0FE0-46F6-BB67-B9DB60104AF4}|laba1.csproj|solutionrelative:controllers\\healthcarecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55AE2E1F-0FE0-46F6-BB67-B9DB60104AF4}|laba1.csproj|c:\\users\\bloodydoc21\\source\\trpo\\1\\laba1\\views\\healthcare\\services.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{55AE2E1F-0FE0-46F6-BB67-B9DB60104AF4}|laba1.csproj|solutionrelative:views\\healthcare\\services.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55AE2E1F-0FE0-46F6-BB67-B9DB60104AF4}|laba1.csproj|c:\\users\\bloodydoc21\\source\\trpo\\1\\laba1\\views\\healthcare\\doctors.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{55AE2E1F-0FE0-46F6-BB67-B9DB60104AF4}|laba1.csproj|solutionrelative:views\\healthcare\\doctors.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55AE2E1F-0FE0-46F6-BB67-B9DB60104AF4}|laba1.csproj|c:\\users\\bloodydoc21\\source\\trpo\\1\\laba1\\views\\healthcare\\doctor.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{55AE2E1F-0FE0-46F6-BB67-B9DB60104AF4}|laba1.csproj|solutionrelative:views\\healthcare\\doctor.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55AE2E1F-0FE0-46F6-BB67-B9DB60104AF4}|laba1.csproj|c:\\users\\bloodydoc21\\source\\trpo\\1\\laba1\\views\\healthcare\\appointment.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{55AE2E1F-0FE0-46F6-BB67-B9DB60104AF4}|laba1.csproj|solutionrelative:views\\healthcare\\appointment.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55AE2E1F-0FE0-46F6-BB67-B9DB60104AF4}|laba1.csproj|c:\\users\\bloodydoc21\\source\\trpo\\1\\laba1\\controllers\\shopcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55AE2E1F-0FE0-46F6-BB67-B9DB60104AF4}|laba1.csproj|solutionrelative:controllers\\shopcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55AE2E1F-0FE0-46F6-BB67-B9DB60104AF4}|laba1.csproj|c:\\users\\bloodydoc21\\source\\trpo\\1\\laba1\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{55AE2E1F-0FE0-46F6-BB67-B9DB60104AF4}|laba1.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55AE2E1F-0FE0-46F6-BB67-B9DB60104AF4}|laba1.csproj|c:\\users\\bloodydoc21\\source\\trpo\\1\\laba1\\views\\shop\\category.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{55AE2E1F-0FE0-46F6-BB67-B9DB60104AF4}|laba1.csproj|solutionrelative:views\\shop\\category.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55AE2E1F-0FE0-46F6-BB67-B9DB60104AF4}|laba1.csproj|c:\\users\\bloodydoc21\\source\\trpo\\1\\laba1\\views\\shop\\productdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{55AE2E1F-0FE0-46F6-BB67-B9DB60104AF4}|laba1.csproj|solutionrelative:views\\shop\\productdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55AE2E1F-0FE0-46F6-BB67-B9DB60104AF4}|laba1.csproj|c:\\users\\bloodydoc21\\source\\trpo\\1\\laba1\\views\\shop\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{55AE2E1F-0FE0-46F6-BB67-B9DB60104AF4}|laba1.csproj|solutionrelative:views\\shop\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55AE2E1F-0FE0-46F6-BB67-B9DB60104AF4}|laba1.csproj|c:\\users\\bloodydoc21\\source\\trpo\\1\\laba1\\views\\demo\\userinfo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{55AE2E1F-0FE0-46F6-BB67-B9DB60104AF4}|laba1.csproj|solutionrelative:views\\demo\\userinfo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55AE2E1F-0FE0-46F6-BB67-B9DB60104AF4}|laba1.csproj|c:\\users\\bloodydoc21\\source\\trpo\\1\\laba1\\controllers\\democontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55AE2E1F-0FE0-46F6-BB67-B9DB60104AF4}|laba1.csproj|solutionrelative:controllers\\democontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55AE2E1F-0FE0-46F6-BB67-B9DB60104AF4}|laba1.csproj|c:\\users\\bloodydoc21\\source\\trpo\\1\\laba1\\views\\demo\\showview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{55AE2E1F-0FE0-46F6-BB67-B9DB60104AF4}|laba1.csproj|solutionrelative:views\\demo\\showview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55AE2E1F-0FE0-46F6-BB67-B9DB60104AF4}|laba1.csproj|c:\\users\\bloodydoc21\\source\\trpo\\1\\laba1\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{55AE2E1F-0FE0-46F6-BB67-B9DB60104AF4}|laba1.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 279,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\BloodyDoc21\\source\\trpo\\1\\laba1\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\BloodyDoc21\\source\\trpo\\1\\laba1\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAC8AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-03T20:27:57.663Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\BloodyDoc21\\source\\trpo\\1\\laba1\\Views\\Products\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Products\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\BloodyDoc21\\source\\trpo\\1\\laba1\\Views\\Products\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Products\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADwAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-03T20:26:48.075Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\BloodyDoc21\\source\\trpo\\1\\laba1\\Views\\Products\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Products\\Details.cshtml",
+              "ToolTip": "C:\\Users\\BloodyDoc21\\source\\trpo\\1\\laba1\\Views\\Products\\Details.cshtml",
+              "RelativeToolTip": "Views\\Products\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-03T20:26:04.105Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\BloodyDoc21\\source\\trpo\\1\\laba1\\Views\\Products\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Products\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\BloodyDoc21\\source\\trpo\\1\\laba1\\Views\\Products\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Products\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-03T20:25:01.763Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\BloodyDoc21\\source\\trpo\\1\\laba1\\Views\\Products\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Products\\Create.cshtml",
+              "ToolTip": "C:\\Users\\BloodyDoc21\\source\\trpo\\1\\laba1\\Views\\Products\\Create.cshtml",
+              "RelativeToolTip": "Views\\Products\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-03T20:24:15.238Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\BloodyDoc21\\source\\trpo\\1\\laba1\\Views\\Products\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Products\\Index.cshtml",
+              "ToolTip": "C:\\Users\\BloodyDoc21\\source\\trpo\\1\\laba1\\Views\\Products\\Index.cshtml",
+              "RelativeToolTip": "Views\\Products\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-03T20:22:54.158Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\BloodyDoc21\\source\\trpo\\1\\laba1\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\BloodyDoc21\\source\\trpo\\1\\laba1\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T08:17:19.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\BloodyDoc21\\source\\trpo\\1\\laba1\\Repositories\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\IProductRepository.cs",
+              "ToolTip": "C:\\Users\\BloodyDoc21\\source\\trpo\\1\\laba1\\Repositories\\IProductRepository.cs",
+              "RelativeToolTip": "Repositories\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T20:10:05.391Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\BloodyDoc21\\source\\trpo\\1\\laba1\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\BloodyDoc21\\source\\trpo\\1\\laba1\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T20:20:47.765Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "InMemoryProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\BloodyDoc21\\source\\trpo\\1\\laba1\\Repositories\\InMemoryProductRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\InMemoryProductRepository.cs",
+              "ToolTip": "C:\\Users\\BloodyDoc21\\source\\trpo\\1\\laba1\\Repositories\\InMemoryProductRepository.cs",
+              "RelativeToolTip": "Repositories\\InMemoryProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T20:16:42.056Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\BloodyDoc21\\source\\trpo\\1\\laba1\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Models\\Product.cs",
+              "ToolTip": "C:\\Users\\BloodyDoc21\\source\\trpo\\1\\laba1\\Models\\Product.cs",
+              "RelativeToolTip": "Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T20:08:53.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Appointment.cshtml",
+              "DocumentMoniker": "C:\\Users\\BloodyDoc21\\source\\trpo\\1\\laba1\\Views\\Healthcare\\Appointment.cshtml",
+              "RelativeDocumentMoniker": "Views\\Healthcare\\Appointment.cshtml",
+              "ToolTip": "C:\\Users\\BloodyDoc21\\source\\trpo\\1\\laba1\\Views\\Healthcare\\Appointment.cshtml",
+              "RelativeToolTip": "Views\\Healthcare\\Appointment.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-19T08:40:07.986Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Doctors.cshtml",
+              "DocumentMoniker": "C:\\Users\\BloodyDoc21\\source\\trpo\\1\\laba1\\Views\\Healthcare\\Doctors.cshtml",
+              "RelativeDocumentMoniker": "Views\\Healthcare\\Doctors.cshtml",
+              "ToolTip": "C:\\Users\\BloodyDoc21\\source\\trpo\\1\\laba1\\Views\\Healthcare\\Doctors.cshtml",
+              "RelativeToolTip": "Views\\Healthcare\\Doctors.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-19T08:29:38.007Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ShopController.cs",
+              "DocumentMoniker": "C:\\Users\\BloodyDoc21\\source\\trpo\\1\\laba1\\Controllers\\ShopController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ShopController.cs",
+              "ToolTip": "C:\\Users\\BloodyDoc21\\source\\trpo\\1\\laba1\\Controllers\\ShopController.cs",
+              "RelativeToolTip": "Controllers\\ShopController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T20:41:36.204Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\BloodyDoc21\\source\\trpo\\1\\laba1\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\BloodyDoc21\\source\\trpo\\1\\laba1\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T08:18:57.548Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Services.cshtml",
+              "DocumentMoniker": "C:\\Users\\BloodyDoc21\\source\\trpo\\1\\laba1\\Views\\Healthcare\\Services.cshtml",
+              "RelativeDocumentMoniker": "Views\\Healthcare\\Services.cshtml",
+              "ToolTip": "C:\\Users\\BloodyDoc21\\source\\trpo\\1\\laba1\\Views\\Healthcare\\Services.cshtml",
+              "RelativeToolTip": "Views\\Healthcare\\Services.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-19T10:36:03.849Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "HealthcareController.cs",
+              "DocumentMoniker": "C:\\Users\\BloodyDoc21\\source\\trpo\\1\\laba1\\Controllers\\HealthcareController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HealthcareController.cs",
+              "ToolTip": "C:\\Users\\BloodyDoc21\\source\\trpo\\1\\laba1\\Controllers\\HealthcareController.cs",
+              "RelativeToolTip": "Controllers\\HealthcareController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T21:41:14.444Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Doctor.cshtml",
+              "DocumentMoniker": "C:\\Users\\BloodyDoc21\\source\\trpo\\1\\laba1\\Views\\Healthcare\\Doctor.cshtml",
+              "RelativeDocumentMoniker": "Views\\Healthcare\\Doctor.cshtml",
+              "ToolTip": "C:\\Users\\BloodyDoc21\\source\\trpo\\1\\laba1\\Views\\Healthcare\\Doctor.cshtml",
+              "RelativeToolTip": "Views\\Healthcare\\Doctor.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-18T21:28:01.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "UserInfo.cshtml",
+              "DocumentMoniker": "C:\\Users\\BloodyDoc21\\source\\trpo\\1\\laba1\\Views\\Demo\\UserInfo.cshtml",
+              "RelativeDocumentMoniker": "Views\\Demo\\UserInfo.cshtml",
+              "ToolTip": "C:\\Users\\BloodyDoc21\\source\\trpo\\1\\laba1\\Views\\Demo\\UserInfo.cshtml",
+              "RelativeToolTip": "Views\\Demo\\UserInfo.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-19T08:18:25.525Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\BloodyDoc21\\source\\trpo\\1\\laba1\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\BloodyDoc21\\source\\trpo\\1\\laba1\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-19T08:25:11.512Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Category.cshtml",
+              "DocumentMoniker": "C:\\Users\\BloodyDoc21\\source\\trpo\\1\\laba1\\Views\\Shop\\Category.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shop\\Category.cshtml",
+              "ToolTip": "C:\\Users\\BloodyDoc21\\source\\trpo\\1\\laba1\\Views\\Shop\\Category.cshtml",
+              "RelativeToolTip": "Views\\Shop\\Category.cshtml",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-19T08:20:11.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\BloodyDoc21\\source\\trpo\\1\\laba1\\Views\\Shop\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shop\\Index.cshtml",
+              "ToolTip": "C:\\Users\\BloodyDoc21\\source\\trpo\\1\\laba1\\Views\\Shop\\Index.cshtml",
+              "RelativeToolTip": "Views\\Shop\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-19T08:20:12.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ProductDetails.cshtml",
+              "DocumentMoniker": "C:\\Users\\BloodyDoc21\\source\\trpo\\1\\laba1\\Views\\Shop\\ProductDetails.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shop\\ProductDetails.cshtml",
+              "ToolTip": "C:\\Users\\BloodyDoc21\\source\\trpo\\1\\laba1\\Views\\Shop\\ProductDetails.cshtml",
+              "RelativeToolTip": "Views\\Shop\\ProductDetails.cshtml",
+              "ViewState": "AgIAALoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-19T08:20:28.92Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ShowView.cshtml",
+              "DocumentMoniker": "C:\\Users\\BloodyDoc21\\source\\trpo\\1\\laba1\\Views\\Demo\\ShowView.cshtml",
+              "RelativeDocumentMoniker": "Views\\Demo\\ShowView.cshtml",
+              "ToolTip": "C:\\Users\\BloodyDoc21\\source\\trpo\\1\\laba1\\Views\\Demo\\ShowView.cshtml",
+              "RelativeToolTip": "Views\\Demo\\ShowView.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-18T19:47:09.219Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\BloodyDoc21\\source\\trpo\\1\\laba1\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\BloodyDoc21\\source\\trpo\\1\\laba1\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACMAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-18T19:36:15.973Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "DemoController.cs",
+              "DocumentMoniker": "C:\\Users\\BloodyDoc21\\source\\trpo\\1\\laba1\\Controllers\\DemoController.cs",
+              "RelativeDocumentMoniker": "Controllers\\DemoController.cs",
+              "ToolTip": "C:\\Users\\BloodyDoc21\\source\\trpo\\1\\laba1\\Controllers\\DemoController.cs",
+              "RelativeToolTip": "Controllers\\DemoController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB4AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T19:26:37.498Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
